@@ -13,4 +13,12 @@ Link: https://www.upwork.com/hiring/mobile/why-you-should-use-asynctask-in-andro
 <br/>
 
 
+**Android fundamentals 07.1: AsyncTask**
+<br/>
+Source: codelab google
+<br/>
+Link: https://codelabs.developers.google.com/codelabs/android-training-create-asynctask/index.html?index=..%2F..android-training#0
+<br/>
+
+
 
