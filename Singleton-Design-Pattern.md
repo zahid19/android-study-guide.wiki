@@ -1,7 +1,6 @@
-Conditions of Singleton Design Pattern:
-<br/>
-1.SINGLE INSTANCE AS PRIVATE & STATIC
-<br/>`
+Conditions of Singleton Design Pattern:\
+1.SINGLE INSTANCE AS PRIVATE & STATIC\
+`
 	Example: private static DatabaseCon obj ;
 `<br/>
 2.CONSTRUCTOR IS PRIVATE
@@ -13,6 +12,5 @@ Conditions of Singleton Design Pattern:
 	Example: public static DatabaseCon getInstance() { ... }
 `<br/>
 
-Check this Java Class implemented with Singleton Pattern:
-<br/>
+Check this Java Class implemented with Singleton Pattern:\
 https://github.com/zahid19/android-study-guide/tree/master/SingletonExampleJava
